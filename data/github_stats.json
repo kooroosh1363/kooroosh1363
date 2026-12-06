@@ -1,22 +1,17 @@
 {
   "username": "kooroosh1363",
-  "refreshed": "2026-12-05",
+  "refreshed": "2026-12-06",
   "public_repos": 87,
   "followers": 19,
   "following": 25,
   "stars": 13,
   "contributions": 1130,
-  "today_count": 1,
+  "today_count": 0,
   "last_7_days": 4,
-  "last_30_days": 11,
+  "last_30_days": 10,
   "active_days": 292,
   "max_daily": 43,
   "days": [
-    {
-      "date": "2025-11-30",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "level": 0,
@@ -278,7 +273,7 @@
       "count": 0
     },
     {
-      "date": "2025-12-01",
+      "date": "2026-12-06",
       "level": 0,
       "count": 0
     },
@@ -543,11 +538,6 @@
       "count": 1
     },
     {
-      "date": "2025-12-02",
-      "level": 0,
-      "count": 0
-    },
-    {
       "date": "2025-12-09",
       "level": 0,
       "count": 0
@@ -804,11 +794,6 @@
     },
     {
       "date": "2026-12-01",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
       "level": 0,
       "count": 0
     },
@@ -1073,11 +1058,6 @@
       "count": 1
     },
     {
-      "date": "2025-12-04",
-      "level": 0,
-      "count": 0
-    },
-    {
       "date": "2025-12-11",
       "level": 0,
       "count": 0
@@ -1334,11 +1314,6 @@
     },
     {
       "date": "2026-12-03",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
       "level": 0,
       "count": 0
     },
@@ -1601,11 +1576,6 @@
       "date": "2026-12-04",
       "level": 1,
       "count": 1
-    },
-    {
-      "date": "2025-12-06",
-      "level": 0,
-      "count": 0
     },
     {
       "date": "2025-12-13",
