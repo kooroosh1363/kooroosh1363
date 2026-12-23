@@ -1,14 +1,14 @@
 {
   "username": "kooroosh1363",
-  "refreshed": "2026-12-22",
+  "refreshed": "2026-12-23",
   "public_repos": 87,
   "followers": 19,
   "following": 25,
   "stars": 13,
   "contributions": 1145,
-  "today_count": 1,
+  "today_count": 0,
   "last_7_days": 7,
-  "last_30_days": 24,
+  "last_30_days": 23,
   "active_days": 306,
   "max_daily": 43,
   "days": [
@@ -1064,6 +1064,11 @@
     },
     {
       "date": "2026-12-16",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
       "level": 0,
       "count": 0
     },
